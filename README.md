@@ -1,2 +1,2 @@
 # my-portfolio 
-my portfolio project in internship purpose
+my new portfolio
